@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35564238/README.md)
 # ⚡ Enerlytics
 
 **Intelligent Electricity Billing, Consumer Dispute Resolution and Consumption Analytics System**
@@ -60,7 +59,9 @@ dispute resolution more efficient.
 | 📁 Phase 2: Project Requirements | [Phase-02](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-02) |
 | 📁 Phase 3: Entities and Relationships | [Phase-03](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-03) |
 | 📁 Phase 4: ERD and Design Description | [Phase-04](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-04) |
+| 📁 Phase 5: Revised Phase 5 Document and Relational Schema | [Phase-05](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-05) |
 | 🗺️ ERD Diagram (Google Drive) | [Open ERD](https://drive.google.com/file/d/1jfZJSCmYNw_p1yoY8yzC2T8LSXlLHiwS/view?usp=sharing) |
+| 🧬 Relational Schema (Google Drive) | [Open Relational Schema](https://drive.google.com/file/d/1jBt0J2EM9IGbOKCL8moyob-zsN9yyX6R/view?usp=sharing) |
 
 ---
 
@@ -81,6 +82,10 @@ Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytic
 ├── Phase-04/
 │   └── Enerlytics_Phase4_ERD_description.pdf
 │
+├── Phase-05/
+│   ├── Enerlytics_Phase5_Revised.pdf
+│   └── Enerlytics_Relational_Schema.png
+│
 └── README.md
 ```
 
@@ -92,6 +97,8 @@ Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytic
 | [`Phase-02`](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-02) | `project_requirement_document.pdf` | Project requirements document for the system. |
 | [`Phase-03`](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-03) | `Enerlytics_Phase3_Entities_and_Relationships.pdf` | Structured data model: 16 entities with attributes, 20 relationships with cardinality and participation, special attributes and 18 business rules. |
 | [`Phase-04`](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-04) | `Enerlytics_Phase4_ERD_description.pdf` | ERD description and design justification. The diagram itself is on [Google Drive](https://drive.google.com/file/d/1jfZJSCmYNw_p1yoY8yzC2T8LSXlLHiwS/view?usp=sharing). |
+| [`Phase-05`](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-05) | [`Enerlytics_Phase5_Revised.pdf`](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/blob/main/Phase-05/Enerlytics_Phase5_Revised.pdf) | Revised Phase 5 document: relational schema and normalization. |
+| [`Phase-05`](https://github.com/Abdullah-tariq777/Intelligent-Electricity-Billing-Consumer-Dispute-Resolution-Consumption-Analytics-System/tree/main/Phase-05) | `Enerlytics_Relational_Schema.png` | Relational schema diagram of the Enerlytics database. The diagram is also on [Google Drive](https://drive.google.com/file/d/1jBt0J2EM9IGbOKCL8moyob-zsN9yyX6R/view?usp=sharing). |
 
 ---
 
@@ -126,6 +133,14 @@ The ERD uses **Crow's Foot notation** and shows keys, cardinalities, participati
 
 ---
 
+## 🧬 Relational Schema (Phase 5)
+
+The relational schema maps the Phase 4 ERD into relational tables with their primary keys and foreign keys.
+
+👉 [View the Relational Schema on Google Drive](https://drive.google.com/file/d/1jBt0J2EM9IGbOKCL8moyob-zsN9yyX6R/view?usp=sharing)
+
+---
+
 ## 📅 Project Progress
 
 | Phase | Topic | Status |
@@ -134,6 +149,7 @@ The ERD uses **Crow's Foot notation** and shows keys, cardinalities, participati
 | Phase 2 | Project Requirements | ✅ Completed |
 | Phase 3 | Entities and Relationships | ✅ Completed |
 | Phase 4 | ERD | ✅ Completed |
+| Phase 5 | Relational Schema | ✅ Completed |
 
 ---
 
@@ -155,6 +171,7 @@ The primary focus is on database design, implementation, constraints, queries, a
 1. Open the phase folder you want to review, using the links above.
 2. Open the PDF inside it, or download it.
 3. For the ERD, open the Google Drive link in the Quick Links table.
+4. For the relational schema, open its Google Drive link in the Quick Links table.
 
 ---
 
@@ -163,4 +180,3 @@ Project Name: Enerlytics
 Academic Project: Database Systems
 ---
 Members : Abdullah Tariq and Soban Sajid
-
