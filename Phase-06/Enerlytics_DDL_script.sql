@@ -1,5 +1,4 @@
 -- ENERLYTICS | Phase 6 : Physical Database DDL
--- PostgreSQL 14+ | Run in a newly created database named Enerlytics.
 -- Contains table definitions and declarative constraints only.
 
 DROP TABLE IF EXISTS ComplaintResolution CASCADE;
