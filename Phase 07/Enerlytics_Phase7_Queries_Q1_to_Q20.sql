@@ -4,7 +4,7 @@
 -- Q1. Which overdue bills still have an outstanding balance, who owes it, and how much has already been paid? (LEFT JOIN keeps bills with no payment at all.)
 SELECT b.bill_id,
        c.full_name,
-       ec.connection_number,
+       ec.connection_number, 
        b.due_date,
        b.total_amount,
        COALESCE(SUM(p.amount), 0)                      AS paid_amount,
